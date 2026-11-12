@@ -10,4 +10,7 @@ class Funcionario:
         return f"Funcionario(a): {self.nome}\nNovo cargo: {self.novo_cargo}\nNovo salário: {self.novo_salario}"
 
 meu_funcionario = Funcionario("Waldinelly", "Professora", 10000.00)
-print(meu_funcionario.promover("Cordenadora", 15000.00))
+print("Nome:", meu_funcionario.nome)
+print("Cargo:", meu_funcionario.cargo)
+print("Salário: R$", meu_funcionario.salario)
+print(meu_funcionario.promover("Coordenadora", 15000.00))

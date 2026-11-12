@@ -11,3 +11,4 @@ class Livro:
 
 meu_livro= Livro("Harry Potter", "JK Rowling")
 print(meu_livro.emprestar())
+print(meu_livro.emprestar())
